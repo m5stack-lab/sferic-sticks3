@@ -3,6 +3,10 @@ on:
   push:
   pull_request:
 
+# Read-only by default; the release job asks for contents: write itself.
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
